@@ -1,0 +1,6 @@
+# Ne jamais publier la clé de signature ni les artefacts de build
+*.keystore
+build/
+*.apk
+*.aab
+keystore.properties
